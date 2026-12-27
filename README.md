@@ -12,7 +12,7 @@
   <a href="mailto:soumitb.ecf@gmail.com"><img src="https://img.shields.io/badge/Email-4A6FA5?style=for-the-badge" alt="Email"/></a>
 </p>
 
-## Professional Summary
+## About
 
 Aspiring Data Engineer with a foundation in distributed data processing, NoSQL data modelling and analytics. Currently pursuing the **PG Certificate Programme in Big Data Analytics at C-DAC**, following a B.Tech in Electronics and Communication Engineering from MIT World Peace University (CGPA: 8.8).
 
@@ -68,7 +68,7 @@ Aspiring Data Engineer with a foundation in distributed data processing, NoSQL d
   </tr>
 </table>
 
-## Professional Highlights
+## Experience and Certifications
 
 <table>
   <tr>
